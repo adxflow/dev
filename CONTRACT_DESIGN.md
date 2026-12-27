@@ -41,6 +41,14 @@ procedure Save (Item : in out Object_Type) is abstract
 
 A successful Save requires a current object and leaves it with a saved identity. The object implementation remains private. The example is a design sketch, not a mandatory base class or compiled implementation.
 
+## Development rules
+
+- Read the current package specifications, approved architecture and existing tests before making changes.
+- Use explicit `overriding` indicators for overridden operations.
+- Do not change established public contracts or business behavior without agreement.
+- Prefer standard Ada facilities over custom framework mechanisms.
+- Report compilation and test success only when actually verified.
+
 ## Development workflow
 
 ```text
